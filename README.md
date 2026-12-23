@@ -1,8 +1,26 @@
-# ShotLine modules
+# ShotLine
 
-The optional text recognition module of ShotLine, a screenshot tool for Windows. ShotLine downloads it by itself when it is switched on in the installer or installed under Settings > OCR. There is nothing to do with these files by hand.
+A small, fast screenshot tool for Windows 10 and 11: capture, annotate, pin to the screen, record video, read text, and translate or rewrite text with the AI of your choice. In English, Japanese and Vietnamese.
 
-The files are under [Releases](https://github.com/TruongGiangg/ShotLine-modules/releases). ShotLine checks each program and model file against a SHA-256 of its own before using it.
+## Download
+
+Get the files from the [latest release](https://github.com/TruongGiangg/ShotLine-modules/releases/latest).
+
+| File | Use |
+| --- | --- |
+| `ShotLine_win_setup_amd64.exe` | Installer |
+| `ShotLine_<version>_portable_x64.exe` | Portable, nothing to install |
+| `ShotLine_<version>_portable_with_OCR_x64.exe` | Portable with the text recognition module |
+
+The files are not code-signed, so Windows SmartScreen may show a warning.
+
+An installed copy looks here for a newer version once a day and tells you about it. Settings > Update checks at once and has the switch for it. Nothing is uploaded.
+
+ShotLine is under the [MIT License](LICENSE) and is based on [sniplite](https://github.com/MrTangLuyao/sniplite).
+
+## Text recognition module
+
+The release `ocr-2` holds the optional text recognition module. ShotLine downloads it by itself when it is switched on in the installer or installed under Settings > OCR, and checks each program and model file against a SHA-256 of its own before using it. There is nothing to do with these files by hand.
 
 ## Made by others
 
